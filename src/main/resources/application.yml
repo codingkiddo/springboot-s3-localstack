@@ -1,0 +1,16 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  s3:
+    bucket: ${APP_S3_BUCKET:demo-bucket}
+    region: ${APP_AWS_REGION:ap-south-1}
+    endpoint: ${APP_S3_ENDPOINT:}
+    access-key: ${APP_AWS_ACCESS_KEY:}
+    secret-key: ${APP_AWS_SECRET_KEY:}
+    path-style-access-enabled: ${APP_S3_PATH_STYLE:false}
+    auto-create-bucket: ${APP_S3_AUTO_CREATE_BUCKET:false}
+    max-file-size-bytes: ${APP_S3_MAX_FILE_SIZE_BYTES:10485760}
